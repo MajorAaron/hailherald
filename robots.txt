@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hailherald.majorsolutions.studio/sitemap.xml
