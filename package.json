@@ -1,0 +1,10 @@
+{
+  "name": "hailherald",
+  "version": "1.0.0",
+  "description": "HailHerald — daily Front Range hail forecast email",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}

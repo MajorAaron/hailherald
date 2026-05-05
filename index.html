@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HailHerald — Tomorrow's hail forecast in your inbox by 5am</title>
+<meta name="description" content="A 5am email that tells Colorado roofers, landscapers, and contractors which job sites are at hail risk today. No app, no dashboard. Try the free zip-code outlook.">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="stylesheet" href="/landing.css">
+<meta property="og:title" content="HailHerald — Tomorrow's hail forecast in your inbox by 5am">
+<meta property="og:description" content="A 5am email for Colorado contractors that tells you which job sites are at hail risk today. Try the free zip outlook.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hailherald.majorsolutions.studio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1623">
+</head>
+<body>
+<header class="topbar">
+  <a href="#" class="brand">
+    <img src="/logo.png" alt="HailHerald" onerror="this.style.display='none'">
+    <span class="brand-name">HailHerald</span>
+  </a>
+  <nav>
+    <a href="#how" class="nav-link">How it works</a>
+    <a href="#pricing" class="nav-link">Pricing</a>
+    <a href="/tool.html" class="nav-link">Free outlook</a>
+    <a href="#subscribe" class="cta-btn">Get the email</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">Front Range hail intel · For contractors only</span>
+        <h1>Tomorrow's hail forecast,<br>in your inbox by <span class="hl">5am</span>.</h1>
+        <p class="lede">Colorado is the hail capital of the United States — over $5B in damage every year. HailHerald is a one-paragraph email that tells you which of your job sites are at risk today. <strong>No app. No dashboard. Just the email.</strong></p>
+        <div class="hero-ctas">
+          <a href="/tool.html" class="primary-btn">Try the free zip outlook →</a>
+          <a href="#subscribe" class="secondary-btn">Subscribe by email</a>
+        </div>
+        <ul class="hero-proof">
+          <li><strong>NWS-grade data</strong> — Storm Prediction Center, in plain English</li>
+          <li><strong>Built for crews</strong> — go/no-go per zip, no meteorology degree required</li>
+          <li><strong>Anti-SaaS</strong> — no logins, no dashboard, just the morning brief</li>
+        </ul>
+      </div>
+      <aside class="hero-card">
+        <header class="card-strap">
+          <span class="card-strap-day" id="hero-card-day">Today, Front Range</span>
+          <span class="card-strap-pill">5:02am brief</span>
+        </header>
+        <div class="card-zip">
+          <span class="zip-label">Zip</span>
+          <span class="zip-num">80303</span>
+          <span class="zip-loc">Boulder · South</span>
+        </div>
+        <p class="card-line"><strong>Risk:</strong> <span class="risk-medium">Medium · Slight Risk (SLGT)</span></p>
+        <p class="card-line"><strong>Hail prob (25mi):</strong> 15%</p>
+        <p class="card-line"><strong>Wind prob:</strong> 5%</p>
+        <p class="card-brief">SPC has Boulder County in a Slight Risk zone today, with the highest hail probability between 2pm and 6pm as outflow boundaries roll east off the Continental Divide. Outdoor work is fine through midday — finish exposed deck-tear-offs by 1pm and stage tarps for the Castle Rock crew first.</p>
+        <ul class="card-actions">
+          <li>Pull crews off open-deck roofing by 1pm.</li>
+          <li>Stage tarps + ground crew for the South Boulder job.</li>
+          <li>Watch the 12:30pm SPC update for upgrade.</li>
+        </ul>
+        <footer class="card-foot">Real briefs are personalized to your 5 zips and signed by HailHerald.</footer>
+      </aside>
+    </div>
+    <div class="hero-bg" aria-hidden="true"></div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="trust-strip">
+    <p>Built for the people who actually <em>work outside</em> on the Front Range:</p>
+    <ul>
+      <li>Roofers</li>
+      <li>Landscapers</li>
+      <li>Auto detailers</li>
+      <li>RV / boat dealers</li>
+      <li>Concrete crews</li>
+      <li>Ranchers</li>
+      <li>Solar installers</li>
+    </ul>
+  </section>
+
+  <!-- THE PROBLEM -->
+  <section class="problem">
+    <div class="container">
+      <h2>Front Range hail is a five-figure problem disguised as a weather problem.</h2>
+      <div class="problem-grid">
+        <div class="problem-card">
+          <div class="amount">$14k</div>
+          <p>"Lost it last May tarping a job that didn't get hit while we missed a storm two zip codes over."</p>
+          <small>— r/Roofing</small>
+        </div>
+        <div class="problem-card">
+          <div class="amount">$80/mo</div>
+          <p>"Paying for a radar app nobody on the crew actually opens."</p>
+          <small>— Front Range Contractors Facebook group</small>
+        </div>
+        <div class="problem-card">
+          <div class="amount">11am</div>
+          <p>"By the time I see the SPC map, my crew has already started the wrong job."</p>
+          <small>— r/Denver hail-season megathread</small>
+        </div>
+        <div class="problem-card">
+          <div class="amount">3 counties</div>
+          <p>"After every storm I'm driving three counties looking for damaged neighborhoods to canvass."</p>
+          <small>— r/Roofing</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how">
+    <div class="container">
+      <h2>How HailHerald reads the sky for you.</h2>
+      <ol class="how-grid">
+        <li>
+          <div class="step-num">1</div>
+          <h3>Pull the SPC outlook</h3>
+          <p>The same Day-1 convective outlook your local meteorologist watches — refreshed every few hours by NOAA.</p>
+        </li>
+        <li>
+          <div class="step-num">2</div>
+          <h3>Map it to your zips</h3>
+          <p>We check the convective probability polygon over each of the up-to-five zip codes you work in.</p>
+        </li>
+        <li>
+          <div class="step-num">3</div>
+          <h3>Translate to plain English</h3>
+          <p>Gemini turns "MRGL Slight Risk · 15% hail" into "tarps ready for South Boulder by lunch, Castle Rock crew is fine."</p>
+        </li>
+        <li>
+          <div class="step-num">4</div>
+          <h3>Send the email at 5am</h3>
+          <p>One short brief in your inbox before the crew leaves the yard. No app, no login, no friction.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- DEMO TEASER -->
+  <section class="demo-teaser">
+    <div class="container demo-grid">
+      <div>
+        <span class="eyebrow">Free instant outlook</span>
+        <h2>Type a Colorado zip. Get today's brief in 5 seconds.</h2>
+        <p>Same data, same plain-English style as the paid email — yours to try, no email required.</p>
+        <a href="/tool.html" class="primary-btn">Open the free outlook →</a>
+        <p class="micro">Try Boulder (80303), Castle Rock (80104), Fort Collins (80525), or Colorado Springs (80906).</p>
+      </div>
+      <div class="demo-mock">
+        <pre class="demo-pre">$ hailherald 80104
+
+CASTLE ROCK · TODAY
+Risk: HIGH (Enhanced)
+Hail prob: 30%   Wind: 15%   Tornado: 2%
+
+SPC has placed Castle Rock in an Enhanced
+Risk for severe weather this afternoon. Hail
+probability stands out — peak window 3–7pm
+as supercells fire off the Palmer Divide.
+
+DECISION: Pull roofing crews by 1pm. Stage
+tarps and ground crew for canvass. Move
+trucks under cover at the shop.</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <h2>Priced like a tool, not like a SaaS dashboard.</h2>
+      <p class="section-sub">Free during the off-season. The paid tiers exist because hail season is a four-month sprint where being right two days out of five pays for itself.</p>
+      <div class="tier-grid">
+        <article class="tier">
+          <header>
+            <h3>Free Watch</h3>
+            <p class="price">$0<span>/mo</span></p>
+          </header>
+          <ul>
+            <li>1 zip code</li>
+            <li>Weekly outlook email</li>
+            <li>Free instant tool access</li>
+          </ul>
+          <a href="#subscribe" class="tier-cta">Sign up free</a>
+        </article>
+        <article class="tier featured">
+          <header>
+            <h3>Pro</h3>
+            <p class="price">$12<span>/mo</span></p>
+            <span class="best">Most popular</span>
+          </header>
+          <ul>
+            <li>5 zip codes</li>
+            <li>Daily 5am email (Apr–Aug)</li>
+            <li>Plain-English go/no-go per site</li>
+            <li>Intra-day SMS upgrade alerts</li>
+            <li>30-day hail history</li>
+          </ul>
+          <a href="#subscribe" class="tier-cta primary">Start Pro</a>
+        </article>
+        <article class="tier">
+          <header>
+            <h3>Crew</h3>
+            <p class="price">$39<span>/mo</span></p>
+          </header>
+          <ul>
+            <li>Unlimited zips / job sites</li>
+            <li>Everything in Pro</li>
+            <li><strong>After-storm canvass map</strong> within 30min</li>
+            <li>Hail-swath polygons (street level)</li>
+            <li>3 crew members on the email</li>
+            <li>CSV export for insurance claims</li>
+          </ul>
+          <a href="#subscribe" class="tier-cta">Start Crew</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <h2>Questions a Front Range contractor would actually ask.</h2>
+      <div class="faq-grid">
+        <details>
+          <summary>Why an email instead of a dashboard or app?</summary>
+          <p>Because the foreman already opens his email at 5am. The product everyone uses beats the product with more features. We'll never make you log into a dashboard to find out if it's hailing today.</p>
+        </details>
+        <details>
+          <summary>What's the data source?</summary>
+          <p>NOAA's Storm Prediction Center Day-1 categorical and probabilistic outlooks. Same data your local TV meteorologist uses — we just translate it into plain English for outdoor crews and map it to your zip codes.</p>
+        </details>
+        <details>
+          <summary>How accurate is the after-storm canvass map?</summary>
+          <p>The Crew tier uses NWS Local Storm Reports plus radar-derived MESH (Maximum Estimated Size of Hail) polygons. Within 30 minutes of impact you get a street-level map of which neighborhoods got hit. Roofers tell us this single feature pays for the year.</p>
+        </details>
+        <details>
+          <summary>What if you're wrong?</summary>
+          <p>We frame every brief as decision support, not a prediction. If we get it badly wrong on a Crew-tier day during hail season, we'll credit you a month — write to <a href="mailto:hello@majorsolutions.studio">hello@majorsolutions.studio</a> and we'll handle it.</p>
+        </details>
+        <details>
+          <summary>Can I add my whole crew?</summary>
+          <p>Pro is a single email. Crew adds two more crew members on the email distribution. Unlimited seats are coming in V2.</p>
+        </details>
+        <details>
+          <summary>Is this only Colorado?</summary>
+          <p>Yes — the Front Range right now (Pueblo to Cheyenne). The model works everywhere, and Texas / Oklahoma / Nebraska are the obvious next zones, but we want to be excellent on the Front Range first.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section class="subscribe" id="subscribe">
+    <div class="container subscribe-card">
+      <span class="eyebrow">Get the email</span>
+      <h2>Sign up free. We'll start mailing you today.</h2>
+      <p>Free Watch tier — once-a-week outlook for one zip code. Upgrade to Pro any time during hail season.</p>
+      <form id="subscribe-form" autocomplete="off">
+        <input type="email" name="email" required placeholder="you@yourcompany.com">
+        <input type="text" name="zip" placeholder="Primary zip (e.g. 80303)" pattern="\d{5}" maxlength="5" inputmode="numeric">
+        <button type="submit">Subscribe free</button>
+      </form>
+      <p id="subscribe-status" class="status" hidden></p>
+      <small>Unsubscribe in one click. We never sell your email. Built by Major Solutions Studio.</small>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container foot">
+    <div>
+      <strong>HailHerald</strong>
+      <p>An anti-SaaS hail forecast for Colorado outdoor business owners. A Major Solutions Studio experiment.</p>
+    </div>
+    <div>
+      <strong>Product</strong>
+      <a href="/tool.html">Free outlook</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div>
+      <strong>Studio</strong>
+      <a href="https://majorsolutions.studio" target="_blank" rel="noopener">Major Solutions Studio</a>
+      <a href="mailto:hello@majorsolutions.studio">hello@majorsolutions.studio</a>
+    </div>
+  </div>
+  <p class="legal">© 2026 Major Solutions Studio. Forecasts derived from NOAA Storm Prediction Center data — informational only, not a substitute for official NWS warnings.</p>
+</footer>
+
+<script>
+window.HAILHERALD_PUBLIC = { posthogKey: "phc_QLq1IyOJF3FIKXvF462tepbZqLj4hHUl5j3OkXE1ReT" };
+</script>
+<script src="/landing.js" defer></script>
+</body>
+</html>

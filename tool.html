@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Hail Outlook — HailHerald</title>
+<meta name="description" content="Get a plain-English hail and severe-weather outlook for any Colorado zip code in seconds. Free for Front Range outdoor business owners.">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="stylesheet" href="/styles.css">
+<meta property="og:title" content="Free Hail Outlook — HailHerald">
+<meta property="og:description" content="Plain-English Front Range hail outlook in seconds. No login. No dashboard.">
+<meta property="og:type" content="website">
+</head>
+<body>
+<header class="topbar">
+  <a href="/" class="brand">
+    <img src="/logo.png" alt="HailHerald" onerror="this.style.display='none'">
+    <span class="brand-name">HailHerald</span>
+  </a>
+  <nav>
+    <a href="/" class="nav-link">Home</a>
+    <a href="/#pricing" class="nav-link">Pricing</a>
+    <a href="/#subscribe" class="cta-btn">Get the email</a>
+  </nav>
+</header>
+
+<main class="tool-shell">
+  <section class="tool-hero">
+    <div class="badge">Free Front Range Outlook</div>
+    <h1>What's the hail outlook for your zip <em>today</em>?</h1>
+    <p class="lede">Enter a Colorado zip code. We'll pull the latest National Weather Service convective outlook and translate it into a one-paragraph brief that tells you what your crew should do today.</p>
+
+    <form id="outlook-form" class="zip-form" autocomplete="off">
+      <label for="zip" class="sr-only">Zip code</label>
+      <input
+        id="zip"
+        name="zip"
+        type="text"
+        inputmode="numeric"
+        pattern="\d{5}"
+        maxlength="5"
+        placeholder="80303"
+        required
+        aria-label="Colorado zip code">
+      <button type="submit" id="submit-btn">Get outlook</button>
+    </form>
+    <p class="zip-hint">Try <button type="button" class="hint-zip" data-zip="80303">80303 (Boulder)</button> · <button type="button" class="hint-zip" data-zip="80525">80525 (Fort Collins)</button> · <button type="button" class="hint-zip" data-zip="80104">80104 (Castle Rock)</button> · <button type="button" class="hint-zip" data-zip="80906">80906 (Colorado Springs)</button></p>
+  </section>
+
+  <section id="result" class="result-pane" hidden aria-live="polite">
+    <div class="result-card">
+      <header class="result-header">
+        <div>
+          <h2 id="result-zip">—</h2>
+          <p id="result-meta" class="result-meta">—</p>
+        </div>
+        <span id="result-risk" class="risk-pill risk-low">Low risk</span>
+      </header>
+      <div id="result-brief" class="brief-body"></div>
+      <ul id="result-actions" class="action-list"></ul>
+      <footer class="result-footer">
+        <span class="data-source" id="data-source">Source: NOAA Storm Prediction Center</span>
+        <button type="button" id="copy-brief" class="ghost-btn" title="Copy this brief">Copy brief</button>
+      </footer>
+    </div>
+
+    <div class="upgrade-card">
+      <h3>Get this every morning at 5am</h3>
+      <p>One short email per day during hail season covering up to 5 zip codes — go/no-go per site, no dashboard, no login.</p>
+      <form id="email-capture" class="email-form">
+        <input type="email" name="email" placeholder="you@yourcompany.com" required>
+        <input type="hidden" name="zip" id="email-zip">
+        <input type="hidden" name="source" value="tool">
+        <button type="submit">Get the daily email</button>
+      </form>
+      <p id="capture-status" class="capture-status" hidden></p>
+      <small>$12/mo Pro after the free tier. Cancel anytime. We never sell your email.</small>
+    </div>
+  </section>
+
+  <section id="error-pane" class="error-pane" hidden>
+    <p id="error-msg"></p>
+    <button type="button" id="error-retry">Try again</button>
+  </section>
+
+  <section class="loading" id="loading-pane" hidden>
+    <div class="spinner" aria-hidden="true"></div>
+    <p>Reading the NWS Storm Prediction Center…</p>
+    <p class="loading-sub" id="loading-sub">Asking the model to translate it into plain English…</p>
+  </section>
+
+  <section class="recent-section">
+    <h2>Recent outlooks</h2>
+    <p class="section-sub">The last few zips folks have looked up. Click one to see today's brief for that area.</p>
+    <ul id="recent-list" class="recent-list"></ul>
+  </section>
+
+  <section class="how">
+    <h2>How HailHerald reads the sky</h2>
+    <ol class="how-list">
+      <li><strong>Pulls the SPC convective outlook</strong> — the same Day-1 hail/wind/tornado map your local meteorologist uses, refreshed every few hours.</li>
+      <li><strong>Maps it to your zip</strong> — looks up the convective probability polygon over your work area.</li>
+      <li><strong>Asks Gemini</strong> to translate the bulletins into a one-paragraph brief written for a contractor, not a meteorologist.</li>
+      <li><strong>Suggests two or three actions</strong> — should you tarp, should you canvass, should you just send the crew on time?</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>HailHerald — a Major Solutions Studio experiment. <a href="/">Back to home</a> · <a href="/#pricing">Pricing</a> · <a href="https://majorsolutions.studio" target="_blank" rel="noopener">Studio</a></p>
+</footer>
+
+<script>
+window.HAILHERALD_PUBLIC = { posthogKey: "phc_QLq1IyOJF3FIKXvF462tepbZqLj4hHUl5j3OkXE1ReT" };
+</script>
+<script src="/app.js" defer></script>
+</body>
+</html>
